@@ -26,7 +26,6 @@ export const site = {
 };
 
 export type Social = {
-  s;
   label: string;
   handle: string;
   href: string;

@@ -17,6 +17,8 @@ export type Project = {
   live?: string;
   repo?: string;
   featured?: boolean;
+  /** Shown next to the green dot; "Live" also makes the dot pulse. */
+  status?: "Live" | "In progress";
 };
 
 export const projects: Project[] = [
