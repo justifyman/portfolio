@@ -25,14 +25,16 @@ export const projects: Project[] = [
   {
     slug: "cutcrow",
     title: "Cutcrow",
-    tagline: "AI Video Editing Software",
+    tagline: "AI video and image maker",
     description:
-      "AI video editing software that helps you cut, trim and edit videos faster than ever using Claude Code and Codex. ",
+      "Paste a link to your app or website, and your own AI agent (Claude Code, Codex, Cursor or OpenCode) makes launch videos, ads, App Store screenshots and slides in your brand. Built with Remotion, editable on a timeline.",
     kind: "desktop",
-    tags: ["Rust", "TypeScript", "Python"],
+    tags: ["TypeScript", "SolidJS", "Electron", "Remotion"],
     image: "/projects/cutcrow-landing.png",
     live: "https://cutcrow.com",
+    repo: "https://github.com/justifyman/cutcrow-editor",
     featured: true,
+    status: "Live",
   },
   {
     slug: "Itqan",
