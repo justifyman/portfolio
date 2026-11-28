@@ -27,10 +27,10 @@ export const projects: Project[] = [
     title: "Cutcrow",
     tagline: "AI video and image maker",
     description:
-      "Paste a link to your app or website, and your own AI agent (Claude Code, Codex, Cursor or OpenCode) makes launch videos, ads, App Store screenshots and slides in your brand. Built with Remotion, editable on a timeline.",
+      "Paste a link to your app or website, and your AI makes launch videos, images, slides, etc. in your brand.",
     kind: "desktop",
     tags: ["TypeScript", "SolidJS", "Electron", "Remotion"],
-    image: "/projects/cutcrow-landing.png",
+    image: "/projects/cutcrow-banner.png",
     live: "https://cutcrow.com",
     repo: "https://github.com/justifyman/cutcrow-editor",
     featured: true,
